@@ -1,1 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+  <class name="com.faceprep.game.Game" table="GAME">
+    <meta attribute = "class-description">
+      This class contains the game detail. 
+    </meta>
+    <id name="gameId" type="int">
+      <column name="GAME_ID" precision="5" scale="0" />
+      <generator class="assigned" />
+    </id>
+    <property name="gamename" type="string">
+      <column name="GAMENAME" length="50" not-null="true" />
+    </property>
+    <property name="createdBy" type="string">
+      <column name="CREATED_BY" length="50" not-null="true" />
+    </property>
+    <property name="createdDate" type="date">
+      <column name="CREATED_DATE" length="7" not-null="true" />
+    </property>
+  </class>
+</hibernate-mapping>
